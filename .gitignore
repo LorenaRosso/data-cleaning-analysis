@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+data/clean_survey_data.csv
+output_summary.csv
